@@ -2,7 +2,7 @@
 
 Personal portfolio site for Inga Valiaugaite, a copywriter specialising in cybersecurity, technology, healthtech and solar content.
 
-Live site: <(https://ingaval.github.io/inga-portfolio/)>
+Live site: https://ingaval.github.io/inga-portfolio/
 
 ## What's in this repo
 
