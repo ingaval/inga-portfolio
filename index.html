@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inga Valiaugaite | Copywriter</title>
+<meta name="description" content="Inga Valiaugaite is a copywriter with 5+ years of experience writing about cybersecurity, technology, healthtech and solar for B2B and B2C audiences.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#F8F7F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Inga Valiaugaite | Copywriter">
+<meta property="og:description" content="A selection of copywriting work from the last 5+ years: cybersecurity, technology, healthtech and solar.">
+<meta name="twitter:card" content="summary_large_image">
+<!-- TODO once the site is live: add <link rel="canonical">, og:url and og:image (absolute URLs, image 1200x630) -->
+<script src="theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+/* homepage only: tokens, nav, footer, buttons and arrows live in site.css */
+section{padding-block:clamp(84px,11vw,164px)}
+.shead{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:12px 32px;margin-bottom:clamp(28px,4vw,52px)}
+.shead h2{font-size:clamp(42px,6.6vw,96px);letter-spacing:-.05em;line-height:.9}
+.shead .mono{color:var(--mute);padding-bottom:.7em;text-align:right}
+
+/* ---------- hero: an inset cobalt panel on the canvas ---------- */
+.hero{padding-block:clamp(14px,2vw,24px) 0}
+.slab{position:relative;background:var(--cob);color:#fff;border-radius:6px;padding:clamp(22px,3.4vw,48px);overflow:hidden;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1.2px);background-size:18px 18px;background-position:9px 9px}
+.slab-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;color:rgba(255,255,255,.82);padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.26)}
+.hero h1{font-size:clamp(44px,7.4vw,118px);font-weight:600;letter-spacing:-.055em;line-height:.9;max-width:13ch;margin:clamp(28px,4.4vw,64px) 0 0}
+.hero h1 em{font-style:normal;color:#C6D2FF}
+.hero-meta{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:clamp(22px,2.6vw,32px);margin-top:clamp(28px,4vw,48px)}
+.hero-meta .ctas{justify-content:flex-start}
+.hero-copy{display:flex;flex-direction:column;gap:clamp(18px,2vw,26px);max-width:1000px}
+.hero-sub{margin:0;max-width:52ch;font:500 clamp(18px,1.7vw,23px)/1.4 var(--display);letter-spacing:-.01em;color:rgba(255,255,255,.92)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.slab .btn{background:#fff;border-color:#fff;color:var(--cob)}
+.slab .btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.slab .btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.slab .btn.line:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.slab a:focus-visible{outline-color:#fff}
+.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid rgba(255,255,255,.28);max-width:1000px}
+.proof div{display:flex;flex-direction:column;gap:6px;padding:14px 20px 0 0}
+.proof div+div{padding-left:20px;border-left:1px solid rgba(255,255,255,.28)}
+.proof b{font:600 clamp(34px,4.2vw,60px)/.95 var(--display);letter-spacing:-.045em;color:#fff}
+.proof span{font-size:clamp(14px,1.15vw,16px);line-height:1.4;color:rgba(255,255,255,.86);max-width:30ch}
+
+/* ---------- work: one tile per client ---------- */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tile{--fg:var(--ink);--soft:var(--line-2);--hi:var(--acc);--tmute:var(--mute);--rule:var(--line);--plate:var(--surface);
+  position:relative;display:flex;flex-direction:column;gap:14px;padding:clamp(20px,2.4vw,32px);
+  border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink)}
+.tile.cob{--fg:#fff;--soft:rgba(255,255,255,.4);--hi:#fff;--tmute:rgba(255,255,255,.84);--rule:rgba(255,255,255,.26);--plate:var(--cob);background:var(--cob);border-color:var(--cob);color:#fff}
+.tile.pale{--fg:var(--pale-ink);--soft:color-mix(in srgb,var(--pale-ink) 34%,transparent);--hi:var(--pale-ink);--tmute:color-mix(in srgb,var(--pale-ink) 84%,transparent);--rule:color-mix(in srgb,var(--pale-ink) 18%,transparent);--plate:var(--pale);background:var(--pale);border-color:var(--pale);color:var(--pale-ink)}
+.tile.night{--fg:var(--on-night);--soft:color-mix(in srgb,var(--on-night) 32%,transparent);--hi:var(--on-night);--tmute:var(--night-mute);--rule:color-mix(in srgb,var(--on-night) 16%,transparent);--plate:var(--night);background:var(--night);border-color:var(--night);color:var(--on-night)}
+.tile a:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+.thead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;color:var(--tmute)}
+/* site.css nudges every arrow on tile hover; here only the hovered link's arrow should move, and the diagonal ones keep their rotation */
+.tile:hover .arr{transform:none}
+.tile:hover .arr.ne{transform:rotate(-45deg)}
+.tile a:hover .arr{transform:translateX(4px)}
+.tile a:hover .arr.ne{transform:rotate(-45deg) translateX(3px)}
+.tile h3{font-size:clamp(26px,2.6vw,38px);letter-spacing:-.035em;line-height:1}
+.tile h3 a{color:inherit;text-decoration:none}
+.tile h3 a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.tile p{margin:0;color:var(--tmute);font-size:15px;max-width:54ch}
+.tbody{display:flex;flex-direction:column;gap:14px;margin-top:auto;padding-top:16px;border-top:1px solid var(--rule)}
+.reads{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.reads li{border-bottom:1px solid var(--rule)}
+.reads a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0;color:var(--fg);text-decoration:none;font:500 clamp(16px,1.3vw,18px)/1.3 var(--display);letter-spacing:-.01em}
+.reads a:hover .t{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.reads .src{display:flex;align-items:center;gap:8px;flex:none;color:var(--tmute);white-space:nowrap}
+.note{font-size:14px;color:var(--tmute)}
+.more{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;min-height:40px;padding:0 14px;border:1px solid color-mix(in srgb,var(--hi) 45%,transparent);border-radius:3px;font-weight:500;font-size:15px;color:var(--hi);text-decoration:none;transition:background .2s,border-color .2s}
+.more:hover{border-color:var(--hi);background:color-mix(in srgb,var(--hi) 10%,transparent)}
+
+/* ---------- recognition ---------- */
+.recognition{padding-top:0}
+.recog{display:grid;grid-template-columns:minmax(0,1.5fr) auto;gap:20px clamp(24px,4vw,56px);align-items:center;padding:clamp(22px,3vw,40px);border:1px solid var(--line-2);border-radius:6px;background:var(--surface)}
+.recog h3{margin:0 0 12px;font:600 clamp(22px,2.1vw,30px)/1.1 var(--display);letter-spacing:-.03em}
+.recog p{margin:0;font-size:clamp(16px,1.3vw,18px);line-height:1.5;color:var(--mute);max-width:60ch}
+
+/* ---------- contact ---------- */
+.contact{padding-bottom:clamp(48px,6vw,80px)}
+.c-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 32px;margin:0 0 clamp(28px,4vw,48px)}
+.contact h2{font-size:clamp(68px,15vw,240px);letter-spacing:-.065em;line-height:.85;margin:0}
+.btn.big{min-height:56px;padding:0 24px;font-size:17px;background:var(--cob);border-color:var(--cob);color:#fff}
+.btn.big:hover{background:var(--ink);border-color:var(--ink)}
+.reach{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink)}
+.reach a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 18px 20px 0;text-decoration:none;font:500 clamp(17px,1.6vw,22px) var(--display);letter-spacing:-.01em;border-bottom:1px solid var(--line);overflow-wrap:anywhere;transition:color .2s}
+.reach a+a{padding-left:20px;border-left:1px solid var(--line)}
+.reach a span.mono{display:block;color:var(--mute);margin-bottom:4px}
+.reach a:hover{color:var(--acc)}
+.foot .flinks{display:flex;flex-wrap:wrap;gap:8px 20px}
+
+/* ---------- responsive ---------- */
+@media (max-width:1023px){
+  .grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:767px){
+  .shead{grid-template-columns:minmax(0,1fr)}
+  .shead .mono{padding-bottom:0;text-align:left}
+  .recog{grid-template-columns:minmax(0,1fr)}
+  .reach{grid-template-columns:minmax(0,1fr)}
+  .reach a+a{padding-left:0;border-left:0}
+}
+@media (max-width:640px){
+  .proof{grid-template-columns:minmax(0,1fr)}
+  .proof div+div{padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.28);margin-top:14px}
+}
+@media (max-width:560px){
+  .slab{border-radius:4px}
+  .reads a{flex-direction:column;gap:4px}
+}
+</style>
+</head>
+<body>
+<a class="skiplink" href="#main">skip to content</a>
+
+<nav class="nav" aria-label="primary"><div class="wrap">
+  <a class="wordmark" href="#top" aria-label="inga valiaugaite, home">iv<span>.</span></a>
+  <div class="navr">
+    <div class="links"><a href="#work">work</a><a class="hide-sm" href="#recognition">recognition</a><a href="#contact">contact</a></div>
+    <button class="toggle" type="button" data-theme-toggle aria-label="Dark mode" aria-pressed="false">
+      <svg class="sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="5" y="5" width="6" height="6"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6 13 13M3 13l1.4-1.4M11.6 4.4 13 3"/></svg>
+      <svg class="moon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M13.5 9.6A5.8 5.8 0 0 1 6.4 2.5a5.8 5.8 0 1 0 7.1 7.1Z"/></svg>
+    </button>
+  </div>
+</div></nav>
+
+<main id="main">
+<header class="hero" id="top"><div class="wrap">
+  <div class="slab">
+    <div class="slab-top mono"><span>inga valiaugaite</span><span>copywriter</span></div>
+    <h1>i write for tech, cybersecurity &amp; <em>healthtech.</em></h1>
+    <div class="hero-meta">
+      <div class="hero-copy">
+        <p class="hero-sub">Hi! Welcome to my portfolio. This is a selection of my copywriting work over the last 5+ years.</p>
+        <div class="proof">
+          <div><b>5+</b><span>years of copywriting and editorial work</span></div>
+          <div><b>4</b><span>publishers and B2B brands, from cybersecurity to solar</span></div>
+          <div><b>1</b><span>article cited as a reference in an academic thesis</span></div>
+        </div>
+      </div>
+      <div class="ctas">
+        <a class="btn" href="#work">see the work <svg class="arr down" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></a>
+        <a class="btn line" href="#contact">get in touch</a>
+      </div>
+    </div>
+  </div>
+</div></header>
+
+<section id="work"><div class="wrap">
+  <div class="shead"><h2>the work</h2><span class="mono">4 clients · selected articles</span></div>
+
+  <div class="grid">
+
+    <!-- Cybernews -->
+    <article class="tile cob" id="cybernews">
+      <div class="thead mono"><span>cybersecurity · technology</span><span>seo · editorial research</span></div>
+      <h3><a href="https://cybernews.com/">Cybernews</a></h3>
+      <p>Cybersecurity, technology, SEO, editorial research, B2B/B2C content.</p>
+      <div class="tbody">
+        <ul class="reads">
+          <li><a href="https://cybernews.com/security/biggest-data-breaches-ever-scale-consequences-and-why-they-still-matter/"><span class="t">The biggest data breaches ever: scale, consequences and why they still matter</span><span class="src mono">cybernews.com <svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></a></li>
+          <li><a href="https://cybernews.com/resources/best-cybersecurity-awareness-training/"><span class="t">Best cybersecurity awareness training</span><span class="src mono">cybernews.com <svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></a></li>
+          <!-- TODO: confirm the exact title of this review -->
+          <li><a href="http://cybernews.com/best-vpn/nordvpn-review/router/"><span class="t">NordVPN review: using it on a router</span><span class="src mono">cybernews.com <svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></a></li>
+        </ul>
+        <a class="more" href="http://cybernews.com/author/ingav/">more on my author page <svg class="arr" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></a>
+      </div>
+    </article>
+
+    <!-- WellnessPulse -->
+    <article class="tile night" id="wellnesspulse">
+      <div class="thead mono"><span>healthtech</span><span>topic research · seo writing</span></div>
+      <h3><a href="https://wellnesspulse.com/">WellnessPulse</a></h3>
+      <p>Topic research, editorial writing, healthtech content, SEO writing.</p>
+      <div class="tbody">
+        <p class="note">While some of the content I've written is not live at the moment, these are some of the health tech articles I've written for the outlet.</p>
+        <ul class="reads">
+          <li><a href="https://drive.google.com/file/d/13JaeVCPJnQ-L0XkMSDH8mffy1jF2g5I8/view?usp=sharing"><span class="t">LifeMD Review 2025: Pros and Cons Reviewed</span><span class="src mono">pdf <svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></a></li>
+          <li><a href="https://drive.google.com/file/d/1p6RQzRkWiSPFXb6o5nQubeH_Gb5Pj9_s/view?usp=sharing"><span class="t">Best Under Desk Treadmill 2025: Our Best Options for Daily Health</span><span class="src mono">pdf <svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></a></li>
+          <li><a href="https://drive.google.com/file/d/1GugLxL5yJ4mj7Mbh9Xh-eyy4dJFB3zp7/view?usp=sharing"><span class="t">Best Red Light Therapy Devices in the UK in 2025</span><span class="src mono">pdf <svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></a></li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- PVcase -->
+    <article class="tile pale" id="pvcase">
+      <div class="thead mono"><span>b2b technology · solar</span><span>long-form · technical research</span></div>
+      <h3><a href="https://pvcase.com/">PVcase</a></h3>
+      <p>Long-form content (e-books), B2B technology, technical research on solar technology and engineering concepts.</p>
+      <div class="tbody">
+        <ul class="reads">
+          <li><a href="https://docs.google.com/document/d/1Rr_SLuslYONi7u34cAEqLuZ2wL5PvOJ_7le_tPGJRpM/edit?usp=sharing"><span class="t">SEO edit: Solar plant design guide: the basics</span><span class="src mono">doc <svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></a></li>
+          <li><a href="https://docs.google.com/document/d/1ebmOGsampiwwXY1OX9KxJGtQFpTxhJPv3eaQU5kl9nw/edit?usp=sharing"><span class="t">E-book: From flatlands to slopes: designing high-performance solar projects on complex terrain</span><span class="src mono">doc <svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></a></li>
+          <li><a href="https://docs.google.com/document/d/1hCSBJ4TVJGyqc-SMEJ-NP_XFWwfNuW0K/edit"><span class="t">Solutio &amp; PVcase case study</span><span class="src mono">doc <svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></a></li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Techopedia -->
+    <article class="tile" id="techopedia">
+      <div class="thead mono"><span>technology · software</span><span>b2b and b2c articles</span></div>
+      <h3><a href="https://www.techopedia.com/">Techopedia</a> <span class="mono" style="font-size:13px;letter-spacing:0;color:var(--mute);font-weight:400">ClickoutMedia</span></h3>
+      <p>B2B and B2C articles covering technology, digital innovation, software, and emerging industry trends.</p>
+      <div class="tbody">
+        <ul class="reads">
+          <li><a href="https://docs.google.com/document/d/1sQYILV55ZDC_yi8QmBXi8HFUEWmISO3LPJ_CSPssNpI/edit?tab=t.0"><span class="t">Best website builders in 2024</span><span class="src mono">doc <svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></a></li>
+          <li><a href="https://docs.google.com/document/d/1P-1iiXtGxScMFlQD2I8x7F5_eAgHcH5WaOPetOrcwvc/edit?tab=t.0#heading=h.mwecfs78h911"><span class="t">Insperity Review 2024: Features, Price, Integrations</span><span class="src mono">doc <svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></a></li>
+          <li><a href="https://docs.google.com/document/d/1Xbbu8BqgOkzjwlnQuKnRlrcurC9GQL7qHEh3wdMjI1E/edit?usp=sharing"><span class="t">Best VPN for Japan in 2024</span><span class="src mono">doc <svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></span></a></li>
+        </ul>
+      </div>
+    </article>
+
+  </div>
+</div></section>
+
+<section class="recognition" id="recognition"><div class="wrap">
+  <div class="shead"><h2>recognition</h2><span class="mono">beyond the byline</span></div>
+  <div class="recog">
+    <div>
+      <h3>Academic citation &amp; recognition</h3>
+      <p>One of my published Techopedia articles was cited as a reference in an academic thesis, extending the reach of my editorial work beyond its original publication.</p>
+    </div>
+    <a class="btn" href="https://webthesis.biblio.polito.it/33137/1/tesi.pdf">view the thesis <svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></a>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="c-head"><h2>let's talk</h2><a class="btn big" href="mailto:ingavaliaugaite@gmail.com">email me <svg class="arr" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></a></div>
+  <div class="reach">
+    <a href="mailto:ingavaliaugaite@gmail.com"><span><span class="mono">email</span>ingavaliaugaite@gmail.com</span><svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></a>
+    <a href="https://www.linkedin.com/in/ingavaliaugaite/"><span><span class="mono">linkedin</span>linkedin.com/in/ingavaliaugaite</span><svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></a>
+    <a href="http://cybernews.com/author/ingav/"><span><span class="mono">cybernews</span>author page</span><svg class="arr ne" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg></a>
+  </div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap mono"><span>inga valiaugaite · copywriter</span><span class="flinks"><a href="mailto:ingavaliaugaite@gmail.com">email</a><a href="https://www.linkedin.com/in/ingavaliaugaite/">LinkedIn</a><a href="#top">back to top</a></span></div></footer>
+<script>
+document.querySelectorAll('a[href^="http"]').forEach(a => {
+  a.target = '_blank';
+  a.rel = 'noopener noreferrer';
+});
+</script>
+</body>
+</html>
